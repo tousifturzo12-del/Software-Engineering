@@ -3,7 +3,7 @@ using namespace std;
 
 int main(){
 
- cout<<"Hello World" ;
+ cout<<"Daftpunc branch korlo" ;
 
 
 return 0;
